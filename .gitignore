@@ -1,0 +1,13 @@
+# Ignore captured photos and generated strips
+captures/*
+archieve/*
+strip/*
+
+# Keep the directory structure tracked in git
+!.gitkeep
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
